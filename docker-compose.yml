@@ -41,7 +41,7 @@ services:
       interval: 5s
       timeout: 10s
       retries: 6
-      start_period: 120s
+      start_period: 1800s
     environment:
       # Use the commented env variable if you need to rebuild KB every startup.
       - "REBUILD_KB=1"
@@ -49,6 +49,7 @@ services:
       - "CONFIG_PATH=/nika/nika.ini"
       - "KB_PATH=/nika/repo.path"
       - "EXTENSIONS_PATH=/nika/build/Release/lib/extensions;/nika/install/sc-machine/lib/extensions;/nika/install/scl-machine/lib/extensions"
+      - "LD_LIBRARY_PATH=/nika/install/scl-machine/lib:/nika/install/sc-machine/lib:/nika/build/Release/lib"
       - "SC_SERVER_HOST=0.0.0.0"
     command:
       - "run"

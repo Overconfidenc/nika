@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -eo pipefail # stop script execution if any errors are encountered
 
+mkdir -p /nika/logs
+
 # script help info
 function usage() {
     cat <<USAGE

@@ -1,62 +1,57 @@
-FROM ubuntu:noble AS base
+FROM ubuntu:noble AS runtime
 
-ENV CCACHE_DIR=/ccache
 USER root
-
-COPY scripts /nika/scripts
-COPY conanfile.py /nika/conanfile.py
-COPY CMakePresets.json /nika/CMakePresets.json
-COPY CMakeLists.txt /nika/CMakeLists.txt
-COPY requirements.txt /nika/requirements.txt
-
-# tini is an init system to forward interrupt signals properly
-RUN apt update && apt install -y --no-install-recommends sudo tini curl ccache python3 python3-pip pipx cmake build-essential ninja-build
-
-# Install Conan
-RUN pipx install conan && \
-    pipx ensurepath
-
-FROM base AS devdeps
 WORKDIR /nika
 
-SHELL ["/bin/bash", "-c"]
-RUN python3 -m venv /nika/.venv && \
-    source /nika/.venv/bin/activate && \
-    pip3 install -r /nika/requirements.txt
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        tini \
+        ca-certificates \
+        curl \
+        python3 \
+        python3-venv \
+        libcurl4 \
+    && rm -rf /var/lib/apt/lists/*
 
-ENV PATH="/root/.local/bin:$PATH"
-RUN conan remote add ostis-ai https://conan.ostis.net/artifactory/api/conan/ostis-ai-library && \
-    conan profile detect && \
-    conan install . --build=missing
+COPY requirements.txt /nika/requirements.txt
+RUN python3 -m venv /nika/.venv \
+    && /nika/.venv/bin/pip install --no-cache-dir -r /nika/requirements.txt
 
-# Install sc-machine binaries
-RUN curl -LO https://github.com/ostis-ai/sc-machine/releases/download/0.10.0/sc-machine-0.10.0-Linux.tar.gz && \
-    mkdir -p install/sc-machine && tar -xvzf sc-machine-0.10.0-Linux.tar.gz -C install/sc-machine --strip-components 1 && \
-    rm -rf sc-machine-0.10.0-Linux.tar.gz && rm -rf install/sc-machine/include
+# Runtime binaries and headers. Conan (conan.ostis.net) is not used: its TLS
+# handshake fails, and these releases match the versions in conanfile.py.
+RUN curl -fsSL -o /tmp/sc-machine.tar.gz \
+        https://github.com/ostis-ai/sc-machine/releases/download/0.10.4/sc-machine-0.10.4-Linux.tar.gz \
+    && mkdir -p /nika/install/sc-machine \
+    && tar -xzf /tmp/sc-machine.tar.gz -C /nika/install/sc-machine --strip-components 1 \
+    && rm -f /tmp/sc-machine.tar.gz
 
-# Install scl-machine libraries
-RUN curl -LO https://github.com/NikitaZotov/scl-machine/releases/download/0.3.0/scl-machine-0.3.0-Linux.tar.gz && \
-    mkdir -p install/scl-machine && tar -xvzf scl-machine-0.3.0-Linux.tar.gz -C install/scl-machine --strip-components 1 && \
-    rm -rf scl-machine-0.3.0-Linux.tar.gz && rm -rf install/scl-machine/include
+RUN curl -fsSL -o /tmp/scl-machine.tar.gz \
+        https://github.com/ostis-ai/scl-machine/releases/download/0.3.1/scl-machine-0.3.1-Linux.tar.gz \
+    && mkdir -p /nika/install/scl-machine \
+    && tar -xzf /tmp/scl-machine.tar.gz -C /nika/install/scl-machine --strip-components 1 \
+    && rm -f /tmp/scl-machine.tar.gz
 
-FROM devdeps AS devcontainer
-RUN apt install -y --no-install-recommends cppcheck valgrind gdb bash-completion ninja-build curl
-ENTRYPOINT ["/bin/bash"]
+FROM runtime AS builder
 
-FROM devdeps AS builder
-COPY . .
-RUN --mount=type=cache,target=/ccache/ cmake --preset release-conan && cmake --build --preset release
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        cmake \
+        build-essential \
+        ninja-build \
+        nlohmann-json3-dev \
+        libcurl4-openssl-dev \
+    && rm -rf /var/lib/apt/lists/*
 
-# Gathering all artifacts together
-FROM devdeps AS final
+COPY . /nika
+RUN cmake -S /nika -B /nika/build/Release -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_PREFIX_PATH="/nika/install/sc-machine;/nika/install/scl-machine" \
+    && cmake --build /nika/build/Release
+
+FROM runtime AS final
 
 COPY --from=builder /nika/scripts /nika/scripts
-COPY --from=builder /nika/install /nika/install
 COPY --from=builder /nika/build/Release /nika/build/Release
-COPY --from=builder /nika/.venv /nika/.venv
+RUN chmod +x /nika/scripts/docker_entrypoint.sh
 
 WORKDIR /nika
-
 EXPOSE 8090
-
 ENTRYPOINT ["/usr/bin/tini", "--", "/nika/scripts/docker_entrypoint.sh"]
