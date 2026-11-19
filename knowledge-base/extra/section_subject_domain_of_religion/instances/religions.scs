@@ -1,0 +1,115 @@
+christianity
+<- concept_religion;
+<- concept_world_religion;
+<- concept_abrahamic_religion;
+<- concept_monotheistic_religion;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[христианство]
+	(* <- lang_ru;; *);
+	[Christianity]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Христианство сложилось в I веке в Иудее. Его общины исповедуют Иисуса Христа Сыном Божьим и признают Библию священным текстом]
+	(* <- lang_ru;; *);
+=> nrel_has_sacred_text: bible;
+=> nrel_has_cult_building: church_of_the_holy_sepulchre;
+=> nrel_holy_city: jerusalem;
+=> nrel_origin_region: judea;
+=> nrel_traditional_founder: jesus_christ;;
+
+islam
+<- concept_religion;
+<- concept_world_religion;
+<- concept_abrahamic_religion;
+<- concept_monotheistic_religion;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[ислам]
+	(* <- lang_ru;; *);
+	[Islam]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Ислам возник в VII веке на Аравийском полуострове. Его исповедание выражено шахадой: нет божества, кроме Бога, и Мухаммад — посланник Бога]
+	(* <- lang_ru;; *);
+=> nrel_has_sacred_text: quran;
+=> nrel_has_cult_building: masjid_al_haram;
+=> nrel_holy_city: mecca;
+=> nrel_holy_city: jerusalem;
+=> nrel_origin_region: arabian_peninsula;
+=> nrel_traditional_founder: muhammad;;
+
+judaism
+<- concept_religion;
+<- concept_world_religion;
+<- concept_abrahamic_religion;
+<- concept_monotheistic_religion;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[иудаизм]
+	(* <- lang_ru;; *);
+	[Judaism]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Иудаизм — авраамическая религия еврейского народа. Её письменная основа — Танах, а культ общины после разрушения Храма сосредоточен в синагоге]
+	(* <- lang_ru;; *);
+=> nrel_has_sacred_text: tanakh;
+=> nrel_has_cult_building: hurva_synagogue;
+=> nrel_holy_city: jerusalem;
+=> nrel_origin_region: judea;;
+
+buddhism
+<- concept_religion;
+<- concept_world_religion;
+<- concept_dharmic_religion;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[буддизм]
+	(* <- lang_ru;; *);
+	[Buddhism]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Буддизм возник в Северной Индии. Его учение связывают с пробуждением Сиддхартхи Гаутамы и с четырьмя благородными истинами. В этой работе буддизм не отнесён ни к монотеизму, ни к политеизму]
+	(* <- lang_ru;; *);
+=> nrel_has_sacred_text: tripitaka;
+=> nrel_has_cult_building: mahabodhi_temple;
+=> nrel_holy_city: bodh_gaya;
+=> nrel_origin_region: south_asia;
+=> nrel_traditional_founder: siddhartha_gautama;;
+
+hinduism
+<- concept_religion;
+<- concept_world_religion;
+<- concept_dharmic_religion;
+<- concept_polytheistic_religion;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[индуизм]
+	(* <- lang_ru;; *);
+	[Hinduism]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Индуизм — семья традиций Южной Азии. У него нет одного основателя. Авторитетными текстами считаются Веды, а в культе почитаются многие божества]
+	(* <- lang_ru;; *);
+=> nrel_has_sacred_text: vedas;
+=> nrel_has_cult_building: kashi_vishwanath_temple;
+=> nrel_holy_city: varanasi;
+=> nrel_origin_region: south_asia;;
+
+shinto
+<- concept_religion;
+<- concept_ethnic_religion;
+<- concept_polytheistic_religion;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[синтоизм]
+	(* <- lang_ru;; *);
+	[Shinto]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Синтоизм — этническая религия Японии, культ ками. У неё нет единого основателя. Одним из её древних письменных памятников является Кодзики]
+	(* <- lang_ru;; *);
+=> nrel_has_sacred_text: kojiki;
+=> nrel_has_cult_building: ise_grand_shrine;
+=> nrel_holy_city: ise;
+=> nrel_origin_region: japanese_archipelago;;

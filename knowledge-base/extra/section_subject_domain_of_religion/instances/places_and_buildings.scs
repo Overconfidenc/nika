@@ -1,0 +1,181 @@
+jerusalem
+<- concept_sacred_city;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Иерусалим]
+	(* <- lang_ru;; *);
+	[Jerusalem]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Иерусалим священен для иудаизма, христианства и ислама: с ним связаны Храм, евангельские события и мечеть Аль-Акса]
+	(* <- lang_ru;; *);;
+
+mecca
+<- concept_sacred_city;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Мекка]
+	(* <- lang_ru;; *);
+	[Mecca]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Мекка — священный город ислама на Аравийском полуострове. В ней находится аль-Масджид аль-Харам, а направление на Мекку задаёт молитву]
+	(* <- lang_ru;; *);;
+
+varanasi
+<- concept_sacred_city;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Варанаси]
+	(* <- lang_ru;; *);
+	[Varanasi]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Варанаси — священный город индуизма на Ганге. Паломники приходят к храмам Шивы и совершают омовение]
+	(* <- lang_ru;; *);;
+
+bodh_gaya
+<- concept_sacred_city;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Бодх-Гая]
+	(* <- lang_ru;; *);
+	[Bodh Gaya]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Бодх-Гая — город в штате Бихар, где, по буддийскому преданию, Сиддхартха Гаутама достиг пробуждения]
+	(* <- lang_ru;; *);;
+
+ise
+<- concept_sacred_city;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Исе]
+	(* <- lang_ru;; *);
+	[Ise]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Исе — город в Японии, где находится главное синтоистское святилище богини Аматэрасу]
+	(* <- lang_ru;; *);;
+
+judea
+<- concept_region;
+=> nrel_main_idtf:
+	[Иудея]
+	(* <- lang_ru;; *);
+	[Judea]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Иудея — историческая область Восточного Средиземноморья, с которой предание связывает ранний иудаизм и возникновение христианства]
+	(* <- lang_ru;; *);;
+
+arabian_peninsula
+<- concept_region;
+=> nrel_main_idtf:
+	[Аравийский полуостров]
+	(* <- lang_ru;; *);
+	[Arabian Peninsula]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Аравийский полуостров — регион, где в VII веке возник ислам и находятся Мекка и Медина]
+	(* <- lang_ru;; *);;
+
+south_asia
+<- concept_region;
+=> nrel_main_idtf:
+	[Южная Азия]
+	(* <- lang_ru;; *);
+	[South Asia]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Южная Азия — регион происхождения индуизма и буддизма]
+	(* <- lang_ru;; *);;
+
+japanese_archipelago
+<- concept_region;
+=> nrel_main_idtf:
+	[Японский архипелаг]
+	(* <- lang_ru;; *);
+	[Japanese archipelago]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Японский архипелаг — регион, с которым связан синтоизм как этническая религия японцев]
+	(* <- lang_ru;; *);;
+
+church_of_the_holy_sepulchre
+<- concept_religious_building;
+<- concept_church;
+=> nrel_main_idtf:
+	[Храм Гроба Господня]
+	(* <- lang_ru;; *);
+	[Church of the Holy Sepulchre]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Храм Гроба Господня в Иерусалиме — церковь на месте, которое христианское предание считает местом распятия и погребения Иисуса Христа]
+	(* <- lang_ru;; *);
+=> nrel_located_in: jerusalem;;
+
+masjid_al_haram
+<- concept_religious_building;
+<- concept_mosque;
+=> nrel_main_idtf:
+	[Заповедная мечеть]
+	(* <- lang_ru;; *);
+	[Masjid al-Haram]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Аль-Масджид аль-Харам — мечеть в Мекке, окружающая Каабу. К ней совершается хадж]
+	(* <- lang_ru;; *);
+=> nrel_located_in: mecca;;
+
+hurva_synagogue
+<- concept_religious_building;
+<- concept_synagogue;
+=> nrel_main_idtf:
+	[синагога Хурва]
+	(* <- lang_ru;; *);
+	[Hurva Synagogue]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Синагога Хурва — иудейское культовое сооружение в Еврейском квартале Старого города Иерусалима]
+	(* <- lang_ru;; *);
+=> nrel_located_in: jerusalem;;
+
+kashi_vishwanath_temple
+<- concept_religious_building;
+<- concept_temple;
+=> nrel_main_idtf:
+	[храм Каши Вишванатх]
+	(* <- lang_ru;; *);
+	[Kashi Vishwanath Temple]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Храм Каши Вишванатх в Варанаси — один из наиболее почитаемых индуистских храмов Шивы]
+	(* <- lang_ru;; *);
+=> nrel_located_in: varanasi;;
+
+mahabodhi_temple
+<- concept_religious_building;
+<- concept_temple;
+=> nrel_main_idtf:
+	[храм Махабодхи]
+	(* <- lang_ru;; *);
+	[Mahabodhi Temple]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Храм Махабодхи в Бодх-Гае построен у дерева Бодхи, под которым, по преданию, Гаутама достиг пробуждения]
+	(* <- lang_ru;; *);
+=> nrel_located_in: bodh_gaya;;
+
+ise_grand_shrine
+<- concept_religious_building;
+<- concept_temple;
+=> nrel_main_idtf:
+	[святилище Исэ]
+	(* <- lang_ru;; *);
+	[Ise Grand Shrine]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Святилище Исэ — главное синтоистское культовое сооружение, посвящённое Аматэрасу]
+	(* <- lang_ru;; *);
+=> nrel_located_in: ise;;

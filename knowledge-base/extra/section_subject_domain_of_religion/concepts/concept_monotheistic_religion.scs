@@ -1,0 +1,30 @@
+concept_monotheistic_religion
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[монотеистическая религия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[monotheistic religion]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Монотеизм здесь означает почитание одного Бога. Буддизм в это множество не включён: в его классических школах нет культа единого Бога-творца]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religion;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (монотеистическая религия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Монотеистическая религия — религия, в которой священным признаётся один Бог.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

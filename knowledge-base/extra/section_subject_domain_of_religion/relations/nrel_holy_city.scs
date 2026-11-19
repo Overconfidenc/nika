@@ -1,0 +1,48 @@
+nrel_holy_city
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[священный город религии*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[holy city of a religion*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Священный город религии* — бинарное ориентированное отношение между религией и городом, который её традиция выделяет как святыню]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_religion;
+=> nrel_second_domain: concept_sacred_city;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_religion;
+			concept_sacred_city
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (священный город религии*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Священный город религии* — бинарное ориентированное отношение между религией и городом, который её традиция выделяет как святыню.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_religion;
+			concept_sacred_city
+		};;
+	*);;

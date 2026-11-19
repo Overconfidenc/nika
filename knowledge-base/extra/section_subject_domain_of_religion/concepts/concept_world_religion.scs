@@ -1,0 +1,38 @@
+concept_world_religion
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[мировая религия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[world religion]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[К мировым здесь отнесены традиции, вышедшие за пределы одного народа и представленные во многих странах. Это учебное разбиение, оно не исчерпывает все исторические классификации]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religion;
+=> nrel_inclusion:
+	concept_abrahamic_religion;
+	concept_dharmic_religion;
+<= nrel_subdividing:
+	{
+		concept_abrahamic_religion;
+		concept_dharmic_religion
+	};
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (мировая религия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Мировая религия — религия, распространённая среди разных народов и не замкнутая на одной этнической общине.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

@@ -1,0 +1,30 @@
+concept_synagogue
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[синагога]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[synagogue]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Синагога — место чтения Торы и общинной молитвы в иудаизме. В отличие от Иерусалимского храма, жертвоприношения в ней не совершаются]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religious_building;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (синагога)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Синагога — культовое сооружение иудейской общины.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

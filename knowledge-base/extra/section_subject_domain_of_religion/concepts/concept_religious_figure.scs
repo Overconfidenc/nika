@@ -1,0 +1,28 @@
+concept_religious_figure
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[религиозная фигура]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[religious figure]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Религиозной фигурой здесь назван человек, с которым традиция связывает происхождение или передачу учения. Это историко-религиоведческое описание, а не богословское исповедание]
+	(* <- lang_ru;; *);
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (религиозная фигура)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Религиозная фигура — человек, которого традиция считает основателем, пророком или учителем религии.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

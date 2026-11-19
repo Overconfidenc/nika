@@ -1,0 +1,28 @@
+concept_region
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[регион происхождения]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[region of origin]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Регион происхождения указывает историческую местность, с которой традиция связывает свои ранние общины, а не современную территорию всех последователей]
+	(* <- lang_ru;; *);
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (регион происхождения)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Регион происхождения — историческая область, в которой сложилась религия.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

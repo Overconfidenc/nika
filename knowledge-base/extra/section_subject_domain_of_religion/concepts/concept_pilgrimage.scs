@@ -1,0 +1,30 @@
+concept_pilgrimage
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[паломничество]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[pilgrimage]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Паломничество отличается от обычного посещения храма дальней дорогой к месту, которое традиция считает священным]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religious_rite;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (паломничество)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Паломничество — религиозный обряд путешествия к священному месту.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

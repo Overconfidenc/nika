@@ -1,0 +1,48 @@
+nrel_serves_in
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[служит в религии*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[serves in a religion*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Служит в религии* — бинарное ориентированное отношение между духовенством и религией, культ которой оно совершает]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_clergy;
+=> nrel_second_domain: concept_religion;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_clergy;
+			concept_religion
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (служит в религии*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Служит в религии* — бинарное ориентированное отношение между духовенством и религией, культ которой оно совершает.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_clergy;
+			concept_religion
+		};;
+	*);;

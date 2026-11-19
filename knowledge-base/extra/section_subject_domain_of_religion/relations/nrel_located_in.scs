@@ -1,0 +1,48 @@
+nrel_located_in
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[находится в священном городе*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[located in a sacred city*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Находится в священном городе* — бинарное ориентированное отношение между культовым сооружением и священным городом, в котором оно расположено]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_religious_building;
+=> nrel_second_domain: concept_sacred_city;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_religious_building;
+			concept_sacred_city
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (находится в священном городе*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Находится в священном городе* — бинарное ориентированное отношение между культовым сооружением и священным городом, в котором оно расположено.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_religious_building;
+			concept_sacred_city
+		};;
+	*);;

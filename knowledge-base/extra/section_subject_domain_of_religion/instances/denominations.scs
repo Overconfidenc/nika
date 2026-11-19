@@ -1,0 +1,69 @@
+orthodoxy
+<- concept_denomination;
+<- concept_christian_denomination;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[православие]
+	(* <- lang_ru;; *);
+	[Eastern Orthodoxy]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Православие — христианская конфессия церквей византийской традиции. Оно признаёт семь вселенских соборов и не подчиняется папе Римскому]
+	(* <- lang_ru;; *);
+=> nrel_denomination_of: christianity;;
+
+catholicism
+<- concept_denomination;
+<- concept_christian_denomination;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[католицизм]
+	(* <- lang_ru;; *);
+	[Catholicism]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Католицизм — христианская конфессия, признающая первенство папы Римского. Её богослужебной и канонической традицией долгое время была латинская]
+	(* <- lang_ru;; *);
+=> nrel_denomination_of: christianity;;
+
+protestantism
+<- concept_denomination;
+<- concept_christian_denomination;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[протестантизм]
+	(* <- lang_ru;; *);
+	[Protestantism]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Протестантизм — совокупность христианских конфессий, возникших в ходе Реформации XVI века. Общим для них является особый авторитет Писания и отказ от власти папы]
+	(* <- lang_ru;; *);
+=> nrel_denomination_of: christianity;;
+
+sunni_islam
+<- concept_denomination;
+<- concept_islamic_denomination;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[суннизм]
+	(* <- lang_ru;; *);
+	[Sunni Islam]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Суннизм — крупнейшая конфессия ислама. Наряду с Кораном она опирается на сунну пророка Мухаммада]
+	(* <- lang_ru;; *);
+=> nrel_denomination_of: islam;;
+
+shia_islam
+<- concept_denomination;
+<- concept_islamic_denomination;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[шиизм]
+	(* <- lang_ru;; *);
+	[Shia Islam]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Шиизм — конфессия ислама, которая связывает верное руководство общиной с родом Али ибн Абу Талиба и институтом имамата]
+	(* <- lang_ru;; *);
+=> nrel_denomination_of: islam;;

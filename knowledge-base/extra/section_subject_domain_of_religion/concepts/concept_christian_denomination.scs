@@ -1,0 +1,36 @@
+concept_christian_denomination
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[христианская конфессия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[Christian denomination]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[В учебном разбиении христианства выделены православие, католицизм и протестантизм. Внутри протестантизма есть много церквей, они в этот фрагмент не разворачиваются]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_denomination;
+<= nrel_subdividing:
+	{
+		orthodoxy;
+		catholicism;
+		protestantism
+	};
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (христианская конфессия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Христианская конфессия — конфессия, принадлежащая христианству.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

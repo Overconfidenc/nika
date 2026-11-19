@@ -1,0 +1,30 @@
+concept_temple
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[храм]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[temple]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[В этом фрагменте храмом названо культовое сооружение индуизма, буддизма или синтоизма. Христианский храм отнесён к классу церквей]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religious_building;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (храм)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Храм — культовое сооружение, в котором почитают божество, будду, бодхисаттву или ками.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

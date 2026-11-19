@@ -1,0 +1,30 @@
+concept_religious_rite
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[религиозный обряд]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[religious rite]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Обряд — повторяемое культовое действие: молитва, инициация, пост, жертва, паломничество]
+	(* <- lang_ru;; *);
+=> nrel_inclusion:
+	concept_pilgrimage;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (религиозный обряд)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Религиозный обряд — установленное традицией культовое действие.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

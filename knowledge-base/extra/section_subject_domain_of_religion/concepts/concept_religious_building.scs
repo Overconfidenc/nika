@@ -1,0 +1,40 @@
+concept_religious_building
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[культовое сооружение]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[religious building]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Культовое сооружение предназначено для молитвы, обряда или хранения святыни. Конкретный архитектурный тип задаётся подклассами]
+	(* <- lang_ru;; *);
+=> nrel_inclusion:
+	concept_church;
+	concept_mosque;
+	concept_synagogue;
+	concept_temple;
+<= nrel_subdividing:
+	{
+		concept_church;
+		concept_mosque;
+		concept_synagogue;
+		concept_temple
+	};
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (культовое сооружение)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Культовое сооружение — здание или комплекс, в котором совершается религиозный культ.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

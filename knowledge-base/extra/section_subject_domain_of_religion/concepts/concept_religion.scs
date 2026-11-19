@@ -1,0 +1,38 @@
+concept_religion
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[религия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[religion]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[В этой работе религия рассматривается как система верований, культовой практики и общины, а не как оценка истинности той или иной традиции]
+	(* <- lang_ru;; *);
+=> nrel_inclusion:
+	concept_world_religion;
+	concept_ethnic_religion;
+	concept_monotheistic_religion;
+	concept_polytheistic_religion;
+<= nrel_subdividing:
+	{
+		concept_world_religion;
+		concept_ethnic_religion
+	};
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (религия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Религия — система представлений о священном, культовых действий и общинных установлений, с помощью которых люди осмысляют мир и организуют совместную жизнь.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

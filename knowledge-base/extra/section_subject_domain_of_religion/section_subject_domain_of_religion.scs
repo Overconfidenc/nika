@@ -1,0 +1,101 @@
+section_subject_domain_of_religion
+=> nrel_main_idtf:
+	[Раздел. Предметная область религий]
+	(* <- lang_ru;; *);
+	[Section. Subject domain of religions]
+	(* <- lang_en;; *);
+<- atomic_section;;
+
+/* Фрагмент подготовлен для лабораторной работы №1.
+   Формулировки составлены по общеизвестным религиоведческим сведениям
+   и не копируют текст учебника. Разбиения учебные и заведомо неполные. */
+
+section_subject_domain_of_religion = [*
+	subject_domain_of_religions
+	<- sc_node_structure;
+	<- subject_domain;
+	=> nrel_main_idtf:
+		[Предметная область религий]
+		(* <- lang_ru;; *);
+		[Subject domain of religions]
+		(* <- lang_en;; *);
+	-> rrel_maximum_studied_object_class:
+		concept_religion;
+	-> rrel_not_maximum_studied_object_class:
+		
+		concept_world_religion;
+		concept_ethnic_religion;
+		concept_abrahamic_religion;
+		concept_dharmic_religion;
+		concept_monotheistic_religion;
+		concept_polytheistic_religion;
+		concept_denomination;
+		concept_christian_denomination;
+		concept_islamic_denomination;
+		concept_sacred_text;
+		concept_religious_building;
+		concept_church;
+		concept_mosque;
+		concept_synagogue;
+		concept_temple;
+		concept_religious_holiday;
+		concept_religious_rite;
+		concept_pilgrimage;
+		concept_clergy;
+		concept_religious_figure;
+		concept_sacred_city;
+		concept_region;
+	-> rrel_explored_relation:
+		
+		nrel_has_sacred_text;
+		nrel_has_cult_building;
+		nrel_holy_city;
+		nrel_origin_region;
+		nrel_denomination_of;
+		nrel_celebrated_by;
+		nrel_rite_of;
+		nrel_serves_in;
+		nrel_traditional_founder;
+		nrel_located_in;
+		nrel_included_in_scripture;;
+*];;
+
+section_subject_domain_of_religion
+-> rrel_key_sc_element:
+	subject_domain_of_religions;
+	
+	concept_religion;
+	concept_world_religion;
+	concept_ethnic_religion;
+	concept_abrahamic_religion;
+	concept_dharmic_religion;
+	concept_monotheistic_religion;
+	concept_polytheistic_religion;
+	concept_denomination;
+	concept_christian_denomination;
+	concept_islamic_denomination;
+	concept_sacred_text;
+	concept_religious_building;
+	concept_church;
+	concept_mosque;
+	concept_synagogue;
+	concept_temple;
+	concept_religious_holiday;
+	concept_religious_rite;
+	concept_pilgrimage;
+	concept_clergy;
+	concept_religious_figure;
+	concept_sacred_city;
+	concept_region;
+	
+	nrel_has_sacred_text;
+	nrel_has_cult_building;
+	nrel_holy_city;
+	nrel_origin_region;
+	nrel_denomination_of;
+	nrel_celebrated_by;
+	nrel_rite_of;
+	nrel_serves_in;
+	nrel_traditional_founder;
+	nrel_located_in;
+	nrel_included_in_scripture;;

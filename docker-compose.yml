@@ -84,6 +84,8 @@ services:
         condition: service_healthy
     command:
       - "--host=problem-solver"
+    volumes:
+      - ./problem-solver/py:/nika/problem-solver/problem-solver/py
     networks:
       - nika
 

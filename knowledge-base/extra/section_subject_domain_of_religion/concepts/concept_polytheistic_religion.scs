@@ -1,0 +1,30 @@
+concept_polytheistic_religion
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[политеистическая религия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[polytheistic religion]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Политеизм в этом фрагменте означает культ многих божеств. Такое описание не отменяет того, что внутри традиции может выделяться верховное божество]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religion;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (политеистическая религия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Политеистическая религия — религия, в культе которой почитается множество божеств.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

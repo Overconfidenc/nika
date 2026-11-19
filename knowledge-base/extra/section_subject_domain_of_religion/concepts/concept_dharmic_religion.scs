@@ -1,0 +1,30 @@
+concept_dharmic_religion
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[дхармическая религия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[dharmic religion]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Дхармические традиции сложились в Южной Азии. В этой работе к ним отнесены индуизм и буддизм]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_world_religion;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (дхармическая религия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Дхармическая религия — мировая религия индийского происхождения, в которой важное место занимают представления о дхарме, карме и перерождении.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

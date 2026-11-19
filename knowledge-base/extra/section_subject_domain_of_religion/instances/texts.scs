@@ -1,0 +1,72 @@
+bible
+<- concept_sacred_text;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Библия]
+	(* <- lang_ru;; *);
+	[Bible]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Библия — священный текст христианства. В неё входят книги Ветхого Завета и Нового Завета]
+	(* <- lang_ru;; *);;
+
+quran
+<- concept_sacred_text;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Коран]
+	(* <- lang_ru;; *);
+	[Quran]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Коран — священный текст ислама. Мусульманская традиция считает его записью откровения, переданного Мухаммаду]
+	(* <- lang_ru;; *);;
+
+tanakh
+<- concept_sacred_text;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Танах]
+	(* <- lang_ru;; *);
+	[Tanakh]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Танах — священный текст иудаизма. Он состоит из Торы, Пророков и Писаний. Христианские церкви включают эти книги в Ветхий Завет Библии]
+	(* <- lang_ru;; *);
+=> nrel_included_in_scripture: bible;;
+
+tripitaka
+<- concept_sacred_text;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Трипитака]
+	(* <- lang_ru;; *);
+	[Tripitaka]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Трипитака, или Палийский канон, — трёхчастное собрание священных текстов буддизма тхеравады: устав, сутты и учение абхидхаммы]
+	(* <- lang_ru;; *);;
+
+vedas
+<- concept_sacred_text;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Веды]
+	(* <- lang_ru;; *);
+	[Vedas]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Веды — древнейший пласт священных текстов индуизма. Традиция выделяет Ригведу, Самаведу, Яджурведу и Атхарваведу]
+	(* <- lang_ru;; *);;
+
+kojiki
+<- concept_sacred_text;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Кодзики]
+	(* <- lang_ru;; *);
+	[Kojiki]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Кодзики — письменный памятник начала VIII века, в котором записаны японские мифы и предания, важные для синтоизма]
+	(* <- lang_ru;; *);;

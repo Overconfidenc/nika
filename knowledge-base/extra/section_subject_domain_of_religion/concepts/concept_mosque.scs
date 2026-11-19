@@ -1,0 +1,30 @@
+concept_mosque
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[мечеть]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[mosque]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Мечеть служит местом совместной молитвы мусульман. Соборная мечеть дополнительно собирает общину на пятничную молитву]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religious_building;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (мечеть)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Мечеть — культовое сооружение ислама.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

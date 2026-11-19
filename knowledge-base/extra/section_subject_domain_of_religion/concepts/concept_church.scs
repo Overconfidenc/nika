@@ -1,0 +1,30 @@
+concept_church
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[церковь]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[church]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Словом «церковь» здесь названо христианское культовое здание, а не христианская община]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religious_building;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (церковь)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Церковь — культовое сооружение христианской общины.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

@@ -1,0 +1,30 @@
+concept_abrahamic_religion
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[авраамическая религия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[Abrahamic religion]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Иудаизм, христианство и ислам связывают с традицией, восходящей к Аврааму, и с представлением о едином Боге]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_world_religion;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (авраамическая религия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Авраамическая религия — мировая религия, входящая в традицию единобожия, которую возводят к Аврааму.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

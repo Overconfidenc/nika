@@ -1,0 +1,28 @@
+concept_sacred_text
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[священный текст]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[sacred text]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Священным считается текст, который община признаёт источником вероучения, молитвы или права. Юридический статус изданий здесь не рассматривается]
+	(* <- lang_ru;; *);
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (священный текст)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Священный текст — текст, который религиозная община признаёт авторитетным источником своего учения или культа.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

@@ -1,0 +1,30 @@
+concept_ethnic_religion
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[этническая религия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[ethnic religion]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Этническая религия хранит культ и мифологию конкретного народа и обычно не ставит целью миссию среди всех народов]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_religion;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (этническая религия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Этническая религия — религия, исторически связанная с одним народом и его территорией.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

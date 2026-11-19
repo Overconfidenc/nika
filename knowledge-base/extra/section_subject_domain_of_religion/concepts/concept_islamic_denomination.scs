@@ -1,0 +1,35 @@
+concept_islamic_denomination
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[исламская конфессия]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[Islamic denomination]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Крупнейшие направления ислама в этом фрагменте — суннизм и шиизм]
+	(* <- lang_ru;; *);
+<= nrel_inclusion:
+	concept_denomination;
+<= nrel_subdividing:
+	{
+		sunni_islam;
+		shia_islam
+	};
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (исламская конфессия)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Исламская конфессия — конфессия, принадлежащая исламу.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

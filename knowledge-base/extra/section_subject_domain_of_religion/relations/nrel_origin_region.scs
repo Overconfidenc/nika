@@ -1,0 +1,48 @@
+nrel_origin_region
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[регион происхождения религии*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[region of origin of a religion*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Регион происхождения религии* — бинарное ориентированное отношение между религией и областью, в которой сложилась её ранняя традиция]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_religion;
+=> nrel_second_domain: concept_region;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_religion;
+			concept_region
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (регион происхождения религии*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Регион происхождения религии* — бинарное ориентированное отношение между религией и областью, в которой сложилась её ранняя традиция.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_religion;
+			concept_region
+		};;
+	*);;

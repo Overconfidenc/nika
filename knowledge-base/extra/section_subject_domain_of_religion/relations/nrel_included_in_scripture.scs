@@ -1,0 +1,48 @@
+nrel_included_in_scripture
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- transitive_relation;
+=> nrel_main_idtf:
+	[входит в состав священного текста*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[included in a sacred text*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Входит в состав священного текста* — бинарное ориентированное транзитивное отношение между священным текстом и более широким священным текстом, в канон которого он включён]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_sacred_text;
+=> nrel_second_domain: concept_sacred_text;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_sacred_text;
+			concept_sacred_text
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (входит в состав священного текста*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Входит в состав священного текста* — бинарное ориентированное транзитивное отношение между священным текстом и более широким священным текстом, в канон которого он включён.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_sacred_text;
+			concept_sacred_text
+		};;
+	*);;

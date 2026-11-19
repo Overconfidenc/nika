@@ -1,0 +1,28 @@
+concept_religious_holiday
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[религиозный праздник]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[religious holiday]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Праздник повторяет событие священной истории или годовой цикл общины. Дата часто зависит от лунного или церковного календаря]
+	(* <- lang_ru;; *);
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (религиозный праздник)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Религиозный праздник — установленный традицией день или период особого культа.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;

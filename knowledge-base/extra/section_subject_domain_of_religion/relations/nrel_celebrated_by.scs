@@ -1,0 +1,48 @@
+nrel_celebrated_by
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[праздник религии*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[holiday of a religion*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Праздник религии* — бинарное ориентированное отношение между религиозным праздником и религией, в календаре которой он совершается]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_religious_holiday;
+=> nrel_second_domain: concept_religion;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_religious_holiday;
+			concept_religion
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (праздник религии*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Праздник религии* — бинарное ориентированное отношение между религиозным праздником и религией, в календаре которой он совершается.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_religious_holiday;
+			concept_religion
+		};;
+	*);;

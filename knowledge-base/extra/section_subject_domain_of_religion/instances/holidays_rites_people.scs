@@ -1,0 +1,253 @@
+christmas
+<- concept_religious_holiday;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Рождество]
+	(* <- lang_ru;; *);
+	[Christmas]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Рождество — христианский праздник рождения Иисуса Христа]
+	(* <- lang_ru;; *);
+=> nrel_celebrated_by: christianity;;
+
+easter
+<- concept_religious_holiday;
+=> nrel_main_idtf:
+	[Пасха]
+	(* <- lang_ru;; *);
+	[Easter]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Пасха — христианский праздник воскресения Иисуса Христа и центральное событие церковного года]
+	(* <- lang_ru;; *);
+=> nrel_celebrated_by: christianity;;
+
+eid_al_fitr
+<- concept_religious_holiday;
+=> nrel_main_idtf:
+	[Ураза-байрам]
+	(* <- lang_ru;; *);
+	[Eid al-Fitr]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Ураза-байрам — исламский праздник разговения, завершающий месяц поста Рамадан]
+	(* <- lang_ru;; *);
+=> nrel_celebrated_by: islam;;
+
+hanukkah
+<- concept_religious_holiday;
+=> nrel_main_idtf:
+	[Ханука]
+	(* <- lang_ru;; *);
+	[Hanukkah]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Ханука — иудейский праздник в память об освящении Второго храма во II веке до нашей эры]
+	(* <- lang_ru;; *);
+=> nrel_celebrated_by: judaism;;
+
+vesak
+<- concept_religious_holiday;
+=> nrel_main_idtf:
+	[Весак]
+	(* <- lang_ru;; *);
+	[Vesak]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Весак — буддийский праздник, в который вспоминают рождение, пробуждение и уход Гаутамы Будды]
+	(* <- lang_ru;; *);
+=> nrel_celebrated_by: buddhism;;
+
+diwali
+<- concept_religious_holiday;
+=> nrel_main_idtf:
+	[Дивали]
+	(* <- lang_ru;; *);
+	[Diwali]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Дивали — индуистский праздник огней, связанный с победой света над тьмой]
+	(* <- lang_ru;; *);
+=> nrel_celebrated_by: hinduism;;
+
+hatsumode
+<- concept_religious_holiday;
+=> nrel_main_idtf:
+	[хацумодэ]
+	(* <- lang_ru;; *);
+	[Hatsumode]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Хацумодэ — первое в новом году посещение синтоистского святилища]
+	(* <- lang_ru;; *);
+=> nrel_celebrated_by: shinto;;
+
+baptism
+<- concept_religious_rite;
+=> nrel_main_idtf:
+	[крещение]
+	(* <- lang_ru;; *);
+	[baptism]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Крещение — христианский обряд вхождения в церковь, совершаемый водой во имя Отца, Сына и Святого Духа]
+	(* <- lang_ru;; *);
+=> nrel_rite_of: christianity;;
+
+salat
+<- concept_religious_rite;
+=> nrel_main_idtf:
+	[намаз]
+	(* <- lang_ru;; *);
+	[salat]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Намаз — обязательная пятикратная молитва в исламе, которую совершают лицом к Мекке]
+	(* <- lang_ru;; *);
+=> nrel_rite_of: islam;;
+
+puja
+<- concept_religious_rite;
+=> nrel_main_idtf:
+	[пуджа]
+	(* <- lang_ru;; *);
+	[puja]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Пуджа — индуистский обряд почитания божества с подношением света, воды, цветов и пищи]
+	(* <- lang_ru;; *);
+=> nrel_rite_of: hinduism;;
+
+hajj
+<- concept_religious_rite;
+<- concept_pilgrimage;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[хадж]
+	(* <- lang_ru;; *);
+	[Hajj]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Хадж — обязательное для способного мусульманина паломничество к Заповедной мечети в Мекке]
+	(* <- lang_ru;; *);
+=> nrel_rite_of: islam;;
+
+jesus_christ
+<- concept_religious_figure;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Иисус Христос]
+	(* <- lang_ru;; *);
+	[Jesus Christ]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Иисус Христос — центральная фигура христианства. Евангелия описывают его проповедь в Галилее и Иудее, казнь и воскресение]
+	(* <- lang_ru;; *);;
+
+muhammad
+<- concept_religious_figure;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Мухаммад]
+	(* <- lang_ru;; *);
+	[Muhammad]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Мухаммад — пророк ислама. Мусульманская традиция считает его получившим Коран и создавшим общину в Мекке и Медине]
+	(* <- lang_ru;; *);;
+
+siddhartha_gautama
+<- concept_religious_figure;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[Сиддхартха Гаутама]
+	(* <- lang_ru;; *);
+	[Siddhartha Gautama]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Сиддхартха Гаутама, Будда Шакьямуни, — учитель, с пробуждением которого буддийская традиция связывает начало своей Дхармы]
+	(* <- lang_ru;; *);;
+
+moses
+<- concept_religious_figure;
+=> nrel_main_idtf:
+	[Моисей]
+	(* <- lang_ru;; *);
+	[Moses]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Моисей — фигура иудейского предания, с которой связан Исход и дарование Торы. Отдельное отношение «основатель» для иудаизма в этом фрагменте не задано: традиция древнее одного лица]
+	(* <- lang_ru;; *);;
+
+orthodox_priest
+<- concept_clergy;
+=> nrel_main_idtf:
+	[православный священник]
+	(* <- lang_ru;; *);
+	[Orthodox priest]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Православный священник — служитель православной церкви, совершающий литургию и таинства]
+	(* <- lang_ru;; *);
+=> nrel_serves_in: christianity;;
+
+imam
+<- concept_clergy;
+=> nrel_main_idtf:
+	[имам]
+	(* <- lang_ru;; *);
+	[imam]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Имам в повседневном суннитском словоупотреблении — человек, который возглавляет совместную молитву. В шиизме так называют и духовного руководителя общины]
+	(* <- lang_ru;; *);
+=> nrel_serves_in: islam;;
+
+rabbi
+<- concept_clergy;
+=> nrel_main_idtf:
+	[раввин]
+	(* <- lang_ru;; *);
+	[rabbi]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Раввин — учитель иудейской общины, получивший право толковать Закон. Он не является священником Храма]
+	(* <- lang_ru;; *);
+=> nrel_serves_in: judaism;;
+
+brahmin
+<- concept_clergy;
+=> nrel_main_idtf:
+	[брахман]
+	(* <- lang_ru;; *);
+	[Brahmin]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Брахман — член жреческого сословия индуизма, хранитель ведийского ритуала и знания]
+	(* <- lang_ru;; *);
+=> nrel_serves_in: hinduism;;
+
+bhikkhu
+<- concept_clergy;
+=> nrel_main_idtf:
+	[бхиккху]
+	(* <- lang_ru;; *);
+	[bhikkhu]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Бхиккху — полностью посвящённый буддийский монашествующий, живущий по уставу Винаи]
+	(* <- lang_ru;; *);
+=> nrel_serves_in: buddhism;;
+
+kannushi
+<- concept_clergy;
+=> nrel_main_idtf:
+	[каннуси]
+	(* <- lang_ru;; *);
+	[kannushi]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Каннуси — синтоистский священнослужитель, который проводит обряды в святилище]
+	(* <- lang_ru;; *);
+=> nrel_serves_in: shinto;;

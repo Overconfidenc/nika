@@ -1,0 +1,28 @@
+concept_sacred_city
+<- sc_node_class;
+<- class;
+<- concept_wit_entity;
+=> nrel_main_idtf:
+	[священный город]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[sacred city]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Священным город делает не административный статус, а святыни, события предания и паломничество]
+	(* <- lang_ru;; *);
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+		[Опр. (священный город)]
+		(* <- lang_ru;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Священный город — город, который религиозная традиция выделяет как место особого культа или откровения.]
+			(* <- lang_ru;; *);;
+		*);;
+	*);;
