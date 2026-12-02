@@ -1,0 +1,48 @@
+nrel_serves_in_denomination
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[служит в конфессии*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[serves in a denomination*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Служит в конфессии* — бинарное ориентированное отношение между духовенством и конфессией, в общине которой оно служит]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_clergy;
+=> nrel_second_domain: concept_denomination;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_clergy;
+			concept_denomination
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (служит в конфессии*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Служит в конфессии* — бинарное ориентированное отношение между духовенством и конфессией, в общине которой оно служит.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_clergy;
+			concept_denomination
+		};;
+	*);;

@@ -1,0 +1,48 @@
+nrel_tradition_figure
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[фигура предания*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[figure of a tradition*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Фигура предания* — бинарное ориентированное отношение между религией и фигурой её предания, которая в этом фрагменте не задана как единственный основатель]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_religion;
+=> nrel_second_domain: concept_religious_figure;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_religion;
+			concept_religious_figure
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (фигура предания*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Фигура предания* — бинарное ориентированное отношение между религией и фигурой её предания, которая в этом фрагменте не задана как единственный основатель.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_religion;
+			concept_religious_figure
+		};;
+	*);;

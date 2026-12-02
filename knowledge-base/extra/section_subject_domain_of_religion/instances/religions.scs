@@ -56,7 +56,8 @@ judaism
 => nrel_has_sacred_text: tanakh;
 => nrel_has_cult_building: hurva_synagogue;
 => nrel_holy_city: jerusalem;
-=> nrel_origin_region: judea;;
+=> nrel_origin_region: judea;
+=> nrel_tradition_figure: moses;;
 
 buddhism
 <- concept_religion;

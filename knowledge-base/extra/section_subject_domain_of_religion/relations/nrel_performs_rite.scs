@@ -1,0 +1,48 @@
+nrel_performs_rite
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[совершает обряд*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[performs a rite*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Совершает обряд* — бинарное ориентированное отношение между духовенством и религиозным обрядом, который оно проводит]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_clergy;
+=> nrel_second_domain: concept_religious_rite;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_clergy;
+			concept_religious_rite
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (совершает обряд*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Совершает обряд* — бинарное ориентированное отношение между духовенством и религиозным обрядом, который оно проводит.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_clergy;
+			concept_religious_rite
+		};;
+	*);;

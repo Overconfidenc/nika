@@ -57,7 +57,17 @@ section_subject_domain_of_religion = [*
 		nrel_serves_in;
 		nrel_traditional_founder;
 		nrel_located_in;
-		nrel_included_in_scripture;;
+		nrel_included_in_scripture;
+		nrel_figure_of_scripture;
+		nrel_tradition_figure;
+		nrel_lies_in_region;
+		nrel_commemorates_figure;
+		nrel_performed_in_building;
+		nrel_oriented_to_city;
+		nrel_uses_sacred_text;
+		nrel_addressed_to_figure;
+		nrel_serves_in_denomination;
+		nrel_performs_rite;;
 *];;
 
 section_subject_domain_of_religion
@@ -98,4 +108,14 @@ section_subject_domain_of_religion
 	nrel_serves_in;
 	nrel_traditional_founder;
 	nrel_located_in;
-	nrel_included_in_scripture;;
+	nrel_included_in_scripture;
+	nrel_figure_of_scripture;
+	nrel_tradition_figure;
+	nrel_lies_in_region;
+	nrel_commemorates_figure;
+	nrel_performed_in_building;
+	nrel_oriented_to_city;
+	nrel_uses_sacred_text;
+	nrel_addressed_to_figure;
+	nrel_serves_in_denomination;
+	nrel_performs_rite;;

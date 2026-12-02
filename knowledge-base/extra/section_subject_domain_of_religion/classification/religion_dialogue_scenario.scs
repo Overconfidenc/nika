@@ -1,0 +1,108 @@
+/* Сценарий диалога лабораторной работы №2.
+   Четыре вопроса и четыре ответа по предметной области религий.
+   Класс about_entity соответствует concept_message_about_entity,
+   класс subdividing соответствует concept_message_about_subdividing,
+   роль сущности — rrel_entity. */
+
+religion_dialogue_scenario
+<- concept_dialogue;
+<- concept_dialogue_in_russian;
+=> nrel_main_idtf:
+	[Сценарий диалога по предметной области религий]
+	(* <- lang_ru;; *);
+=> nrel_note:
+	[Учебный сценарий из четырёх вопросов и четырёх ответов. Вопросы о сущности отнесены к сообщению о сущности, вопрос о разбиении — к сообщению о разбиении. В каждом вопросе выделена одна сущность]
+	(* <- lang_ru;; *);;
+
+religion_dialog_q1
+<- concept_atomic_message;
+<- concept_message_about_entity;
+-> rrel_entity:: islam;;
+
+religion_dialog_q1_text
+=> nrel_sc_text_translation: religion_dialog_q1;
+-> [Что такое ислам?]
+(* <- lang_ru;; *);;
+
+religion_dialog_a1
+<- concept_atomic_message;;
+
+religion_dialog_a1_text
+=> nrel_sc_text_translation: religion_dialog_a1;
+-> [ислам - Ислам возник в VII веке на Аравийском полуострове. Его исповедание выражено шахадой: нет божества, кроме Бога, и Мухаммад — посланник Бога.]
+(* <- lang_ru;; *);;
+
+religion_dialog_q1 => nrel_reply: religion_dialog_a1;;
+
+religion_dialog_q2
+<- concept_atomic_message;
+<- concept_message_about_entity;
+-> rrel_entity:: quran;;
+
+religion_dialog_q2_text
+=> nrel_sc_text_translation: religion_dialog_q2;
+-> [Что такое Коран?]
+(* <- lang_ru;; *);;
+
+religion_dialog_a2
+<- concept_atomic_message;;
+
+religion_dialog_a2_text
+=> nrel_sc_text_translation: religion_dialog_a2;
+-> [Коран - Коран — священный текст ислама. Мусульманская традиция считает его записью откровения, переданного Мухаммаду.]
+(* <- lang_ru;; *);;
+
+religion_dialog_q2 => nrel_reply: religion_dialog_a2;;
+
+religion_dialog_q3
+<- concept_atomic_message;
+<- concept_message_about_entity;
+-> rrel_entity:: muhammad;;
+
+religion_dialog_q3_text
+=> nrel_sc_text_translation: religion_dialog_q3;
+-> [Кто такой Мухаммад?]
+(* <- lang_ru;; *);;
+
+religion_dialog_a3
+<- concept_atomic_message;;
+
+religion_dialog_a3_text
+=> nrel_sc_text_translation: religion_dialog_a3;
+-> [Мухаммад - Мухаммад — пророк ислама. Мусульманская традиция считает его получившим Коран и создавшим общину в Мекке и Медине.]
+(* <- lang_ru;; *);;
+
+religion_dialog_q3 => nrel_reply: religion_dialog_a3;;
+
+religion_dialog_q4
+<- concept_atomic_message;
+<- concept_message_about_subdividing;
+-> rrel_entity:: concept_religion;;
+
+religion_dialog_q4_text
+=> nrel_sc_text_translation: religion_dialog_q4;
+-> [Каким бывает религия?]
+(* <- lang_ru;; *);;
+
+religion_dialog_a4
+<- concept_atomic_message;;
+
+religion_dialog_a4_text
+=> nrel_sc_text_translation: religion_dialog_a4;
+-> [религия разбивается на этническая религия, мировая религия.]
+(* <- lang_ru;; *);;
+
+religion_dialog_q4 => nrel_reply: religion_dialog_a4;;
+
+religion_dialogue_scenario
+-> rrel_1:: religion_dialog_q1;
+-> rrel_2:: religion_dialog_a1;
+-> rrel_3:: religion_dialog_q2;
+-> rrel_4:: religion_dialog_a2;
+-> rrel_5:: religion_dialog_q3;
+-> rrel_6:: religion_dialog_a3;
+-> rrel_7:: religion_dialog_q4;
+-> rrel_8:: religion_dialog_a4;;
+
+section_subject_domain_of_religion
+-> rrel_key_sc_element: religion_dialogue_scenario;;

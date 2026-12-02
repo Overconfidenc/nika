@@ -1,0 +1,1452 @@
+{
+  "version": "20240304",
+  "language": "ru",
+  "intents": [
+    {
+      "name": "about_entity"
+    },
+    {
+      "name": "subdividing"
+    }
+  ],
+  "entities": [
+    {
+      "name": "rrel_entity",
+      "roles": [],
+      "lookups": [
+        "free-text"
+      ]
+    }
+  ],
+  "traits": [],
+  "utterances": [
+    {
+      "text": "Что такое авраамическая религия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 31,
+          "body": "авраамическая религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое христианская конфессия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 32,
+          "body": "христианская конфессия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое церковь?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "церковь",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое духовенство?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 21,
+          "body": "духовенство",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое конфессия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 19,
+          "body": "конфессия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое дхармическая религия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 30,
+          "body": "дхармическая религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое этническая религия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 28,
+          "body": "этническая религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое исламская конфессия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 29,
+          "body": "исламская конфессия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое монотеистическая религия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 34,
+          "body": "монотеистическая религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое мечеть?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 16,
+          "body": "мечеть",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое паломничество?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 23,
+          "body": "паломничество",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое политеистическая религия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 34,
+          "body": "политеистическая религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое регион происхождения?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 30,
+          "body": "регион происхождения",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое религия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое культовое сооружение?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 30,
+          "body": "культовое сооружение",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое религиозная фигура?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 28,
+          "body": "религиозная фигура",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое религиозный праздник?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 30,
+          "body": "религиозный праздник",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое религиозный обряд?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 27,
+          "body": "религиозный обряд",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое священный город?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 25,
+          "body": "священный город",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое священный текст?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 25,
+          "body": "священный текст",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое синагога?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "синагога",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое храм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 14,
+          "body": "храм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое мировая религия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 25,
+          "body": "мировая религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое православие?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 21,
+          "body": "православие",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое католицизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 20,
+          "body": "католицизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое протестантизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 23,
+          "body": "протестантизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое суннизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "суннизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое шиизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "шиизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Рождество?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 19,
+          "body": "Рождество",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Пасха?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "Пасха",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Ураза-байрам?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 22,
+          "body": "Ураза-байрам",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Ханука?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 16,
+          "body": "Ханука",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Весак?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "Весак",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Дивали?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 16,
+          "body": "Дивали",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое хацумодэ?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "хацумодэ",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое крещение?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "крещение",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое намаз?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "намаз",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое пуджа?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "пуджа",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое хадж?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 14,
+          "body": "хадж",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое чтение Торы?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 21,
+          "body": "чтение Торы",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое принятие прибежища?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 28,
+          "body": "принятие прибежища",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое охараи?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 16,
+          "body": "охараи",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Иисус Христос?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 23,
+          "body": "Иисус Христос",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Мухаммад?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "Мухаммад",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Сиддхартха Гаутама?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 28,
+          "body": "Сиддхартха Гаутама",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Моисей?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 16,
+          "body": "Моисей",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое православный священник?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 32,
+          "body": "православный священник",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое имам?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 14,
+          "body": "имам",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое раввин?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 16,
+          "body": "раввин",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое брахман?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "брахман",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое бхиккху?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "бхиккху",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое каннуси?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "каннуси",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Иерусалим?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 19,
+          "body": "Иерусалим",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Мекка?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "Мекка",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Варанаси?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "Варанаси",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Бодх-Гая?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "Бодх-Гая",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Исе?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 13,
+          "body": "Исе",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Иудея?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "Иудея",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Аравийский полуостров?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 31,
+          "body": "Аравийский полуостров",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Южная Азия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 20,
+          "body": "Южная Азия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Японский архипелаг?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 28,
+          "body": "Японский архипелаг",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Храм Гроба Господня?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 29,
+          "body": "Храм Гроба Господня",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Заповедная мечеть?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 27,
+          "body": "Заповедная мечеть",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое синагога Хурва?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 24,
+          "body": "синагога Хурва",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое храм Каши Вишванатх?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 29,
+          "body": "храм Каши Вишванатх",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое храм Махабодхи?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 24,
+          "body": "храм Махабодхи",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое святилище Исэ?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 23,
+          "body": "святилище Исэ",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое христианство?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 22,
+          "body": "христианство",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое ислам?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "ислам",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое иудаизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "иудаизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое буддизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "буддизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое индуизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "индуизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое синтоизм?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "синтоизм",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Библия?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 16,
+          "body": "Библия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Коран?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "Коран",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Танах?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 15,
+          "body": "Танах",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Трипитака?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 19,
+          "body": "Трипитака",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Веды?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 14,
+          "body": "Веды",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое Кодзики?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 17,
+          "body": "Кодзики",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое обращён к фигуре*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 27,
+          "body": "обращён к фигуре*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое праздник религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 27,
+          "body": "праздник религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое посвящён фигуре*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 26,
+          "body": "посвящён фигуре*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое конфессия религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 28,
+          "body": "конфессия религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое фигура священного текста*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 35,
+          "body": "фигура священного текста*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое культовое сооружение религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 39,
+          "body": "культовое сооружение религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое священный текст религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 34,
+          "body": "священный текст религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое священный город религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 34,
+          "body": "священный город религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое входит в состав священного текста*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 44,
+          "body": "входит в состав священного текста*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое лежит в регионе*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 26,
+          "body": "лежит в регионе*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое находится в священном городе*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 39,
+          "body": "находится в священном городе*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое обращён к священному городу*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 38,
+          "body": "обращён к священному городу*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое регион происхождения религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 39,
+          "body": "регион происхождения религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое совершается в сооружении*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 35,
+          "body": "совершается в сооружении*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое совершает обряд*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 26,
+          "body": "совершает обряд*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое обряд религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 24,
+          "body": "обряд религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое служит в религии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 27,
+          "body": "служит в религии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое служит в конфессии*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 29,
+          "body": "служит в конфессии*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое фигура предания*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 26,
+          "body": "фигура предания*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое традиционный основатель*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 34,
+          "body": "традиционный основатель*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Что такое использует священный текст*?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 37,
+          "body": "использует священный текст*",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Кто такой Мухаммад?",
+      "intent": "about_entity",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 10,
+          "end": 18,
+          "body": "Мухаммад",
+          "entities": []
+        }
+      ],
+      "traits": []
+    },
+    {
+      "text": "Каким бывает религия?",
+      "intent": "subdividing",
+      "entities": [
+        {
+          "entity": "rrel_entity",
+          "start": 13,
+          "end": 20,
+          "body": "религия",
+          "entities": []
+        }
+      ],
+      "traits": []
+    }
+  ]
+}

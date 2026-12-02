@@ -9,7 +9,8 @@ christmas
 => nrel_note:
 	[Рождество — христианский праздник рождения Иисуса Христа]
 	(* <- lang_ru;; *);
-=> nrel_celebrated_by: christianity;;
+=> nrel_celebrated_by: christianity;
+=> nrel_commemorates_figure: jesus_christ;;
 
 easter
 <- concept_religious_holiday;
@@ -21,7 +22,8 @@ easter
 => nrel_note:
 	[Пасха — христианский праздник воскресения Иисуса Христа и центральное событие церковного года]
 	(* <- lang_ru;; *);
-=> nrel_celebrated_by: christianity;;
+=> nrel_celebrated_by: christianity;
+=> nrel_commemorates_figure: jesus_christ;;
 
 eid_al_fitr
 <- concept_religious_holiday;
@@ -57,7 +59,8 @@ vesak
 => nrel_note:
 	[Весак — буддийский праздник, в который вспоминают рождение, пробуждение и уход Гаутамы Будды]
 	(* <- lang_ru;; *);
-=> nrel_celebrated_by: buddhism;;
+=> nrel_celebrated_by: buddhism;
+=> nrel_commemorates_figure: siddhartha_gautama;;
 
 diwali
 <- concept_religious_holiday;
@@ -93,7 +96,8 @@ baptism
 => nrel_note:
 	[Крещение — христианский обряд вхождения в церковь, совершаемый водой во имя Отца, Сына и Святого Духа]
 	(* <- lang_ru;; *);
-=> nrel_rite_of: christianity;;
+=> nrel_rite_of: christianity;
+=> nrel_addressed_to_figure: jesus_christ;;
 
 salat
 <- concept_religious_rite;
@@ -105,7 +109,9 @@ salat
 => nrel_note:
 	[Намаз — обязательная пятикратная молитва в исламе, которую совершают лицом к Мекке]
 	(* <- lang_ru;; *);
-=> nrel_rite_of: islam;;
+=> nrel_rite_of: islam;
+=> nrel_oriented_to_city: mecca;
+=> nrel_uses_sacred_text: quran;;
 
 puja
 <- concept_religious_rite;
@@ -131,7 +137,46 @@ hajj
 => nrel_note:
 	[Хадж — обязательное для способного мусульманина паломничество к Заповедной мечети в Мекке]
 	(* <- lang_ru;; *);
-=> nrel_rite_of: islam;;
+=> nrel_rite_of: islam;
+=> nrel_performed_in_building: masjid_al_haram;;
+
+torah_reading
+<- concept_religious_rite;
+=> nrel_main_idtf:
+	[чтение Торы]
+	(* <- lang_ru;; *);
+	[Torah reading]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Чтение Торы — иудейский обряд публичного чтения свитка Торы в синагоге]
+	(* <- lang_ru;; *);
+=> nrel_rite_of: judaism;
+=> nrel_uses_sacred_text: tanakh;;
+
+taking_refuge
+<- concept_religious_rite;
+=> nrel_main_idtf:
+	[принятие прибежища]
+	(* <- lang_ru;; *);
+	[taking refuge]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Принятие прибежища — буддийский обряд, в котором человек прибегает к Будде, Дхарме и Сангхе]
+	(* <- lang_ru;; *);
+=> nrel_rite_of: buddhism;
+=> nrel_addressed_to_figure: siddhartha_gautama;;
+
+oharai
+<- concept_religious_rite;
+=> nrel_main_idtf:
+	[охараи]
+	(* <- lang_ru;; *);
+	[oharai]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Охараи — синтоистский обряд очищения, который проводит каннуси в святилище]
+	(* <- lang_ru;; *);
+=> nrel_rite_of: shinto;;
 
 jesus_christ
 <- concept_religious_figure;
@@ -143,7 +188,8 @@ jesus_christ
 	(* <- lang_en;; *);
 => nrel_note:
 	[Иисус Христос — центральная фигура христианства. Евангелия описывают его проповедь в Галилее и Иудее, казнь и воскресение]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_figure_of_scripture: bible;;
 
 muhammad
 <- concept_religious_figure;
@@ -155,7 +201,8 @@ muhammad
 	(* <- lang_en;; *);
 => nrel_note:
 	[Мухаммад — пророк ислама. Мусульманская традиция считает его получившим Коран и создавшим общину в Мекке и Медине]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_figure_of_scripture: quran;;
 
 siddhartha_gautama
 <- concept_religious_figure;
@@ -167,7 +214,8 @@ siddhartha_gautama
 	(* <- lang_en;; *);
 => nrel_note:
 	[Сиддхартха Гаутама, Будда Шакьямуни, — учитель, с пробуждением которого буддийская традиция связывает начало своей Дхармы]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_figure_of_scripture: tripitaka;;
 
 moses
 <- concept_religious_figure;
@@ -178,7 +226,8 @@ moses
 	(* <- lang_en;; *);
 => nrel_note:
 	[Моисей — фигура иудейского предания, с которой связан Исход и дарование Торы. Отдельное отношение «основатель» для иудаизма в этом фрагменте не задано: традиция древнее одного лица]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_figure_of_scripture: tanakh;;
 
 orthodox_priest
 <- concept_clergy;
@@ -190,7 +239,9 @@ orthodox_priest
 => nrel_note:
 	[Православный священник — служитель православной церкви, совершающий литургию и таинства]
 	(* <- lang_ru;; *);
-=> nrel_serves_in: christianity;;
+=> nrel_serves_in: christianity;
+=> nrel_serves_in_denomination: orthodoxy;
+=> nrel_performs_rite: baptism;;
 
 imam
 <- concept_clergy;
@@ -202,7 +253,10 @@ imam
 => nrel_note:
 	[Имам в повседневном суннитском словоупотреблении — человек, который возглавляет совместную молитву. В шиизме так называют и духовного руководителя общины]
 	(* <- lang_ru;; *);
-=> nrel_serves_in: islam;;
+=> nrel_serves_in: islam;
+=> nrel_serves_in_denomination: sunni_islam;
+=> nrel_serves_in_denomination: shia_islam;
+=> nrel_performs_rite: salat;;
 
 rabbi
 <- concept_clergy;
@@ -226,7 +280,8 @@ brahmin
 => nrel_note:
 	[Брахман — член жреческого сословия индуизма, хранитель ведийского ритуала и знания]
 	(* <- lang_ru;; *);
-=> nrel_serves_in: hinduism;;
+=> nrel_serves_in: hinduism;
+=> nrel_performs_rite: puja;;
 
 bhikkhu
 <- concept_clergy;
@@ -250,4 +305,5 @@ kannushi
 => nrel_note:
 	[Каннуси — синтоистский священнослужитель, который проводит обряды в святилище]
 	(* <- lang_ru;; *);
-=> nrel_serves_in: shinto;;
+=> nrel_serves_in: shinto;
+=> nrel_performs_rite: oharai;;

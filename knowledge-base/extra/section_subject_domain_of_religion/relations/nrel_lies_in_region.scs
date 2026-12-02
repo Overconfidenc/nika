@@ -1,0 +1,48 @@
+nrel_lies_in_region
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[лежит в регионе*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[lies in a region*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Лежит в регионе* — бинарное ориентированное отношение между священным городом и регионом, на территории которого он находится]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_sacred_city;
+=> nrel_second_domain: concept_region;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_sacred_city;
+			concept_region
+		};;
+	*);
+<- rrel_key_sc_element:
+	...
+	(*
+		=> nrel_main_idtf:
+			[Опр. (лежит в регионе*)]
+			(* <- lang_ru;; *);;
+		<- definition;;
+		<= nrel_sc_text_translation:
+			...
+			(*
+				-> rrel_example:
+					[Лежит в регионе* — бинарное ориентированное отношение между священным городом и регионом, на территории которого он находится.]
+					(* <- lang_ru;; *);;
+			*);;
+		<= nrel_using_constants:
+		{
+			concept_sacred_city;
+			concept_region
+		};;
+	*);;

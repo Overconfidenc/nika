@@ -8,7 +8,8 @@ jerusalem
 	(* <- lang_en;; *);
 => nrel_note:
 	[Иерусалим священен для иудаизма, христианства и ислама: с ним связаны Храм, евангельские события и мечеть Аль-Акса]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_lies_in_region: judea;;
 
 mecca
 <- concept_sacred_city;
@@ -20,7 +21,8 @@ mecca
 	(* <- lang_en;; *);
 => nrel_note:
 	[Мекка — священный город ислама на Аравийском полуострове. В ней находится аль-Масджид аль-Харам, а направление на Мекку задаёт молитву]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_lies_in_region: arabian_peninsula;;
 
 varanasi
 <- concept_sacred_city;
@@ -32,7 +34,8 @@ varanasi
 	(* <- lang_en;; *);
 => nrel_note:
 	[Варанаси — священный город индуизма на Ганге. Паломники приходят к храмам Шивы и совершают омовение]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_lies_in_region: south_asia;;
 
 bodh_gaya
 <- concept_sacred_city;
@@ -44,7 +47,8 @@ bodh_gaya
 	(* <- lang_en;; *);
 => nrel_note:
 	[Бодх-Гая — город в штате Бихар, где, по буддийскому преданию, Сиддхартха Гаутама достиг пробуждения]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_lies_in_region: south_asia;;
 
 ise
 <- concept_sacred_city;
@@ -56,7 +60,8 @@ ise
 	(* <- lang_en;; *);
 => nrel_note:
 	[Исе — город в Японии, где находится главное синтоистское святилище богини Аматэрасу]
-	(* <- lang_ru;; *);;
+	(* <- lang_ru;; *);
+=> nrel_lies_in_region: japanese_archipelago;;
 
 judea
 <- concept_region;
