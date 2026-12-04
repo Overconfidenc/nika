@@ -1,0 +1,121 @@
+@if_scripture = [*
+	_message
+		<-_ concept_message;
+		<-_ concept_message_about_entity;
+		_-> rrel_entity:: _entity;;
+	_entity
+		<-_ concept_religion;
+		_=> nrel_has_sacred_text:: _scripture;;
+*];;
+
+@then_scripture = [*
+	_message _=> nrel_reply:: _reply_message;;
+	_reply_message
+		<-_ concept_message_about_entity;
+		<-_ concept_atomic_message;;
+*];;
+
+@impl_scripture = (@if_scripture => @then_scripture);;
+@impl_scripture <- nrel_implication;;
+
+lr_religion_about_scripture
+<- concept_answer_on_standard_message_rule;
+<- concept_answer_on_standard_message_rule_priority_1;
+=> nrel_answer_pattern:
+	{ rrel_1: concept_phrase_about_religion_and_scripture };
+-> rrel_main_key_sc_element: @impl_scripture;;
+
+atomic_logical_formula
+-> @if_scripture;
+-> @then_scripture;;
+
+@if_figure = [*
+	_message
+		<-_ concept_message;
+		<-_ concept_message_about_entity;
+		_-> rrel_entity:: _entity;;
+	_entity
+		<-_ concept_religious_figure;
+		_=> nrel_figure_of_scripture:: _scripture;;
+*];;
+
+@then_figure = [*
+	_message _=> nrel_reply:: _reply_message;;
+	_reply_message
+		<-_ concept_message_about_entity;
+		<-_ concept_atomic_message;;
+*];;
+
+@impl_figure = (@if_figure => @then_figure);;
+@impl_figure <- nrel_implication;;
+
+lr_religion_about_figure
+<- concept_answer_on_standard_message_rule;
+<- concept_answer_on_standard_message_rule_priority_1;
+=> nrel_answer_pattern:
+	{ rrel_1: concept_phrase_about_religious_figure_and_scripture };
+-> rrel_main_key_sc_element: @impl_figure;;
+
+atomic_logical_formula
+-> @if_figure;
+-> @then_figure;;
+
+@if_building = [*
+	_message
+		<-_ concept_message;
+		<-_ concept_message_about_entity;
+		_-> rrel_entity:: _entity;;
+	_entity
+		<-_ concept_religious_building;
+		_=> nrel_located_in:: _sacred_city;;
+*];;
+
+@then_building = [*
+	_message _=> nrel_reply:: _reply_message;;
+	_reply_message
+		<-_ concept_message_about_entity;
+		<-_ concept_atomic_message;;
+*];;
+
+@impl_building = (@if_building => @then_building);;
+@impl_building <- nrel_implication;;
+
+lr_religion_about_building
+<- concept_answer_on_standard_message_rule;
+<- concept_answer_on_standard_message_rule_priority_1;
+=> nrel_answer_pattern:
+	{ rrel_1: concept_phrase_about_building_and_city };
+-> rrel_main_key_sc_element: @impl_building;;
+
+atomic_logical_formula
+-> @if_building;
+-> @then_building;;
+
+@if_subdividing = [*
+	_message
+		<-_ concept_message;
+		<-_ concept_message_about_subdividing;
+		_-> rrel_entity:: concept_religion;;
+	_parts _=> nrel_subdividing:: concept_religion;;
+*];;
+
+@then_subdividing = [*
+	_message _=> nrel_reply:: _reply_message;;
+	_reply_message
+		<-_ concept_message_about_subdividing;
+		<-_ concept_atomic_message;;
+*];;
+
+@impl_subdividing = (@if_subdividing => @then_subdividing);;
+@impl_subdividing <- nrel_implication;;
+
+lr_religion_about_subdividing
+<- concept_answer_on_standard_message_rule;
+<- concept_answer_on_standard_message_rule_priority_1;
+=> nrel_answer_pattern:
+	{ rrel_1: concept_phrase_about_religion_subdividing };
+-> rrel_main_key_sc_element: @impl_subdividing;;
+
+atomic_logical_formula
+-> @if_subdividing;
+-> @then_subdividing;;

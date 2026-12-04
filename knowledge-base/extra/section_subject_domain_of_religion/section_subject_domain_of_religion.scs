@@ -118,4 +118,13 @@ section_subject_domain_of_religion
 	nrel_uses_sacred_text;
 	nrel_addressed_to_figure;
 	nrel_serves_in_denomination;
-	nrel_performs_rite;;
+	nrel_performs_rite;
+
+	concept_phrase_about_religion_and_scripture;
+	concept_phrase_about_religious_figure_and_scripture;
+	concept_phrase_about_building_and_city;
+	concept_phrase_about_religion_subdividing;
+	lr_religion_about_scripture;
+	lr_religion_about_figure;
+	lr_religion_about_building;
+	lr_religion_about_subdividing;;

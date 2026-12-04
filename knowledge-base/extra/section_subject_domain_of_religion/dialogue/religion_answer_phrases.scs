@@ -1,0 +1,145 @@
+@religion_name_link = _[];;
+@religion_name_link => nrel_system_identifier: [_religion_name];;
+
+@scripture_name_link = _[];;
+@scripture_name_link => nrel_system_identifier: [_scripture_name];;
+
+@figure_name_link = _[];;
+@figure_name_link => nrel_system_identifier: [_figure_name];;
+
+@building_name_link = _[];;
+@building_name_link => nrel_system_identifier: [_building_name];;
+
+@city_name_link = _[];;
+@city_name_link => nrel_system_identifier: [_city_name];;
+
+@class_name_link = _[];;
+@class_name_link => nrel_system_identifier: [_class_name];;
+
+@scripture_pattern = [*
+	_message
+		<-_ concept_message;
+		_-> rrel_entity:: _entity;;
+	_entity
+		<-_ concept_religion;
+		_=> nrel_main_idtf:: @religion_name_link
+			(* <-_ lang_ru;; *);
+		_=> nrel_has_sacred_text:: _scripture;;
+	_scripture
+		_=> nrel_main_idtf:: @scripture_name_link
+			(* <-_ lang_ru;; *);;
+*];;
+
+@figure_pattern = [*
+	_message
+		<-_ concept_message;
+		_-> rrel_entity:: _entity;;
+	_entity
+		<-_ concept_religious_figure;
+		_=> nrel_main_idtf:: @figure_name_link
+			(* <-_ lang_ru;; *);
+		_=> nrel_figure_of_scripture:: _scripture;;
+	_scripture
+		_=> nrel_main_idtf:: @scripture_name_link
+			(* <-_ lang_ru;; *);;
+*];;
+
+@building_pattern = [*
+	_message
+		<-_ concept_message;
+		_-> rrel_entity:: _entity;;
+	_entity
+		<-_ concept_religious_building;
+		_=> nrel_main_idtf:: @building_name_link
+			(* <-_ lang_ru;; *);
+		_=> nrel_located_in:: _sacred_city;;
+	_sacred_city
+		_=> nrel_main_idtf:: @city_name_link
+			(* <-_ lang_ru;; *);;
+*];;
+
+@subdividing_pattern = [*
+	_message
+		<-_ concept_message;
+		_-> rrel_entity:: concept_religion;;
+	concept_religion
+		_=> nrel_main_idtf:: @class_name_link
+			(* <-_ lang_ru;; *);;
+	_parts _=> nrel_subdividing:: concept_religion;;
+*];;
+
+concept_phrase_about_religion_and_scripture
+<- sc_node_class;
+=> nrel_main_idtf:
+	[фраза о религии и её священном тексте]
+	(* <- lang_ru;; *);
+<= nrel_inclusion: concept_phrase;;
+
+concept_phrase_about_religion_and_scripture ->
+	[${_religion_name} — религия, её священный текст — ${_scripture_name}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @scripture_pattern;;
+	*);
+	[Священный текст традиции ${_religion_name} — ${_scripture_name}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @scripture_pattern;;
+	*);;
+
+concept_phrase_about_religious_figure_and_scripture
+<- sc_node_class;
+=> nrel_main_idtf:
+	[фраза о религиозной фигуре и священном тексте]
+	(* <- lang_ru;; *);
+<= nrel_inclusion: concept_phrase;;
+
+concept_phrase_about_religious_figure_and_scripture ->
+	[${_figure_name} — религиозная фигура, о ней рассказывает ${_scripture_name}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @figure_pattern;;
+	*);
+	[Предание связывает ${_figure_name} со священным текстом ${_scripture_name}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @figure_pattern;;
+	*);;
+
+concept_phrase_about_building_and_city
+<- sc_node_class;
+=> nrel_main_idtf:
+	[фраза о культовом сооружении и священном городе]
+	(* <- lang_ru;; *);
+<= nrel_inclusion: concept_phrase;;
+
+concept_phrase_about_building_and_city ->
+	[${_building_name} — культовое сооружение в городе ${_city_name}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @building_pattern;;
+	*);
+	[Город ${_city_name} — место, где расположено ${_building_name}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @building_pattern;;
+	*);;
+
+concept_phrase_about_religion_subdividing
+<- sc_node_class;
+=> nrel_main_idtf:
+	[фраза о разбиении религии]
+	(* <- lang_ru;; *);
+<= nrel_inclusion: concept_phrase;;
+
+concept_phrase_about_religion_subdividing ->
+	[${_class_name} в этой предметной области разбивается на $...{_parts}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @subdividing_pattern;;
+	*);
+	[Учебное разбиение класса ${_class_name}: $...{_parts}.]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @subdividing_pattern;;
+	*);;
