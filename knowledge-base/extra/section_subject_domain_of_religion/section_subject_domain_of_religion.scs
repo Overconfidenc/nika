@@ -127,4 +127,12 @@ section_subject_domain_of_religion
 	lr_religion_about_scripture;
 	lr_religion_about_figure;
 	lr_religion_about_building;
-	lr_religion_about_subdividing;;
+	lr_religion_about_subdividing;
+
+	concept_message_about_religion_adaptation;
+	concept_religion_knowledge_added_by_adaptation;
+	nrel_adaptation_report;
+	nrel_adapted_sacred_text;
+	nrel_adapted_holy_city;
+	concept_phrase_about_religion_adaptation;
+	lr_religion_about_adaptation;;

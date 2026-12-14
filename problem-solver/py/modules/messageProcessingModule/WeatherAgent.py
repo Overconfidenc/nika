@@ -55,6 +55,11 @@ class WeatherAgent(ScAgentClassic):
                 classify_religion_question(message_addr, self.logger)
             except Exception:
                 self.logger.exception("Religion question classifier failed")
+            try:
+                from .ReligionAdaptationAgent import adapt_religion_knowledge
+                adapt_religion_knowledge(message_addr, self.logger)
+            except Exception:
+                self.logger.exception("Religion adaptation agent failed")
 
             message_type = ScKeynodes.resolve(
                 "concept_message_about_weather", sc_type.CONST_NODE_CLASS)

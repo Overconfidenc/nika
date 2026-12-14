@@ -44,6 +44,12 @@ _CLASSES_TO_CLEAR = (
 )
 
 
+def reset_identifier_cache():
+    """Drop the in-process name index after the adaptation agent adds entities."""
+    global _IDENTIFIERS
+    _IDENTIFIERS = None
+
+
 def classify_religion_question(message: ScAddr, log: logging.Logger = logger) -> bool:
     text = _message_text(message)
     if not text:

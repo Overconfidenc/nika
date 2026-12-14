@@ -1,0 +1,23 @@
+{
+  "source": "local-file",
+  "additions": [
+    {
+      "system_id": "sufism",
+      "name_ru": "суфизм",
+      "name_en": "Sufism",
+      "class_id": "concept_islamic_denomination",
+      "religion_id": "islam",
+      "subdividing_class_id": "concept_islamic_denomination",
+      "note": "Суфизм — мистико-аскетическое течение ислама, добавленное агентом адаптации из локального JSON"
+    },
+    {
+      "system_id": "zen_buddhism",
+      "name_ru": "дзэн",
+      "name_en": "Zen",
+      "class_id": "concept_denomination",
+      "religion_id": "buddhism",
+      "subdividing_class_id": "",
+      "note": "Дзэн — школа буддизма, добавленная агентом адаптации из локального JSON"
+    }
+  ]
+}

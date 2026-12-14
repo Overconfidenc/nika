@@ -1,0 +1,155 @@
+concept_message_about_religion_adaptation
+<- sc_node_class;
+=> nrel_main_idtf:
+	[сообщение об адаптации знаний о религии]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[message about religion knowledge adaptation]
+	(* <- lang_en;; *);
+=> nrel_wit_ai_idtf:
+	[religion_adaptation];
+<= nrel_inclusion:
+	concept_message;;
+
+concept_religion_knowledge_added_by_adaptation
+<- sc_node_class;
+=> nrel_main_idtf:
+	[знание о религии, добавленное агентом адаптации]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[religion knowledge added by the adaptation agent]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Класс помечает конфессии, которые агент адаптации погрузил из локального JSON, а не из исходного фрагмента предметной области]
+	(* <- lang_ru;; *);;
+
+nrel_adaptation_report
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[отчёт адаптации знаний*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[knowledge adaptation report*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Отчёт адаптации знаний* связывает сообщение-команду с текстом о том, что агент погрузил и что вывел]
+	(* <- lang_ru;; *);;
+
+nrel_adapted_sacred_text
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[выведенный священный текст конфессии*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[adapted sacred text of a denomination*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Выведенный священный текст конфессии* — связь, которую агент адаптации выводит из священного текста религии, к которой относится конфессия]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_denomination;
+=> nrel_second_domain: concept_sacred_text;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_denomination;
+			concept_sacred_text
+		};;
+	*);;
+
+nrel_adapted_holy_city
+<- sc_node_non_role_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+	[выведенный священный город конфессии*]
+	(* <- lang_ru;; *);
+=> nrel_main_idtf:
+	[adapted holy city of a denomination*]
+	(* <- lang_en;; *);
+=> nrel_note:
+	[Выведенный священный город конфессии* — связь, которую агент адаптации выводит из священного города религии, к которой относится конфессия]
+	(* <- lang_ru;; *);
+=> nrel_first_domain: concept_denomination;
+=> nrel_second_domain: concept_sacred_city;
+=> nrel_definitional_domain:
+	...
+	(*
+		<= nrel_combination:
+		{
+			concept_denomination;
+			concept_sacred_city
+		};;
+	*);;
+
+@adaptation_report_link = _[];;
+@adaptation_report_link => nrel_system_identifier: [_adaptation_report];;
+
+@adaptation_pattern = [*
+	_message _=> nrel_adaptation_report:: @adaptation_report_link;;
+*];;
+
+concept_phrase_about_religion_adaptation
+<- sc_node_class;
+=> nrel_main_idtf:
+	[фраза отчёта адаптации знаний о религии]
+	(* <- lang_ru;; *);
+<= nrel_inclusion: concept_phrase;;
+
+concept_phrase_about_religion_adaptation ->
+	[${_adaptation_report}]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @adaptation_pattern;;
+	*);
+	[Отчёт агента адаптации знаний. ${_adaptation_report}]
+	(*
+		<- lang_ru;;
+		=> nrel_phrase_template: @adaptation_pattern;;
+	*);;
+
+@if_report_link = _[];;
+
+@if_adaptation = [*
+	_message
+		<-_ concept_message_about_religion_adaptation;
+		_=> nrel_adaptation_report:: @if_report_link;;
+*];;
+
+@then_adaptation = [*
+	_message _=> nrel_reply:: _reply_message;;
+	_reply_message
+		<-_ concept_message_about_religion_adaptation;
+		<-_ concept_atomic_message;;
+*];;
+
+@impl_adaptation = (@if_adaptation => @then_adaptation);;
+@impl_adaptation <- nrel_implication;;
+
+lr_religion_about_adaptation
+<- concept_answer_on_standard_message_rule;
+<- concept_answer_on_standard_message_rule_priority_1;
+=> nrel_answer_pattern:
+	{ rrel_1: concept_phrase_about_religion_adaptation };
+-> rrel_main_key_sc_element: @impl_adaptation;;
+
+atomic_logical_formula
+-> @if_adaptation;
+-> @then_adaptation;;
